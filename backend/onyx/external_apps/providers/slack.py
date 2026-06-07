@@ -89,6 +89,7 @@ class SlackProvider(OAuthExternalAppProvider, OnyxManagedExtApp):
                     "groups:read",
                     "im:history",
                     "im:read",
+                    "im:write",
                     "users:read",
                 ]
             ),
